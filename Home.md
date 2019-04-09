@@ -5,4 +5,4 @@ Welcome to the 24-Game-Solver-C-plus wiki!
 
 **Example. input number is 4896 in green color.**
 
-![](https://github.com/kijjasarun/24-Game-Solver-C-plus/blob/master/2.png)
+![](https://github.com/kijjasarun/24-Game-Solver-C-plus/blob/master/2.2.png)
